@@ -1,42 +1,172 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>7th IDPA Congress – Invitation</title>
-<style>
-  .flyer { display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto; }
-  .support {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    padding: 20px 16px 32px;
-    color: #173b75;
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-  }
-  .support p { margin: 0; font-size: 15px; font-weight: 700; }
-  .support img { display: block; width: 72px; max-width: 30vw; height: auto; }
-</style>
-</head>
-<body style="margin:0;padding:0;background-color:#f2f5f8;">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;background-color:#f2f5f8;">
-  <tr>
-    <td align="center" style="padding:0;">
-      <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="600" style="width:100%;max-width:600px;border-collapse:collapse;background-color:#ffffff;">
-        <tr>
-          <td style="padding:0;font-size:0;line-height:0;">
-            <img class="flyer" src="assets/idpa-flyer-center-hq.png" alt="7th International Developmental Pediatrics Association Congress flyer" style="display:block;width:100%;max-width:600px;height:auto;border:0;">
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
-<section class="support" aria-label="Organisational support">
-  <p>Organisational support</p>
-  <img src="assets/ceo-support.png" alt="CEO Caspian Event Organisers">
-</section>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f8f9" />
+    <title>7th IDPA Congress – Invitation</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #173b75;
+        background: #f2f5f8;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        background: #f2f5f8;
+      }
+
+      .poster {
+        width: min(100%, 768px);
+        margin: 0 auto;
+        padding: 16px 20px 8px;
+        background: #f3f8f9;
+        text-align: center;
+      }
+
+      .partners {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: center;
+        gap: 16px;
+        min-height: 150px;
+      }
+
+      .partner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .partner img {
+        display: block;
+        max-width: 100%;
+        max-height: 130px;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .partner-idpa img { width: 84px; }
+      .partner-association img { width: 140px; }
+      .partner-center img { width: 155px; }
+
+      .partner-idpa span {
+        margin-top: 2px;
+        color: #138b91;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      h1 {
+        margin: 22px 0 20px;
+        color: #cf102d;
+        font-size: clamp(22px, 3.8vw, 30px);
+        font-weight: 700;
+        line-height: 1.28;
+      }
+
+      h1 span { display: block; }
+
+      h2 {
+        margin: 20px 0 8px;
+        color: #173b75;
+        font-size: clamp(23px, 4vw, 32px);
+        line-height: 1.2;
+      }
+
+      .art {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .date {
+        margin: 18px 0 2px;
+        color: #173b75;
+        font-size: clamp(21px, 3.8vw, 29px);
+        font-weight: 700;
+        line-height: 1.25;
+      }
+
+      .location {
+        margin: 0 0 18px;
+        color: #173b75;
+        font-size: clamp(21px, 3.8vw, 29px);
+        font-weight: 700;
+        line-height: 1.25;
+      }
+
+      .website {
+        margin: 8px 0 0;
+        color: #cf102d;
+        font-size: clamp(20px, 3.5vw, 26px);
+        font-weight: 700;
+      }
+
+      .support {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 20px 16px 28px;
+        color: #173b75;
+        text-align: center;
+      }
+
+      .support p { margin: 0; font-size: 15px; font-weight: 700; }
+      .support img { display: block; width: 72px; max-width: 30vw; height: auto; }
+
+      @media (max-width: 520px) {
+        .poster { padding: 12px 12px 6px; }
+        .partners { min-height: 118px; gap: 8px; }
+        .partner img { max-height: 105px; }
+        .partner-idpa img { width: 68px; }
+        .partner-association img { width: 112px; }
+        .partner-center img { width: 124px; }
+        .partner-idpa span { font-size: 12px; }
+        h1 { margin: 18px 0 16px; }
+        h2 { margin-top: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="poster">
+      <div class="partners" aria-label="Congress partners">
+        <div class="partner partner-idpa">
+          <img src="assets/idpa-emblem.png" alt="IDPA emblem" />
+          <span>IDPA 2027</span>
+        </div>
+        <div class="partner partner-association">
+          <img src="assets/idpa-association-mark.png" alt="International Developmental Pediatrics Association" />
+        </div>
+        <div class="partner partner-center">
+          <img src="assets/pediatric-center-mark.png" alt="Republican Pediatric Center of Azerbaijan" />
+        </div>
+      </div>
+
+      <h1>
+        <span>7th INTERNATIONAL DEVELOPMENTAL</span>
+        <span>PEDIATRICS ASSOCIATION (IDPA) CONGRESS</span>
+      </h1>
+
+      <h2>Children with Chronic Conditions</h2>
+      <img class="art" src="assets/baku-skyline-art.png" alt="Baku skyline illustration" />
+
+      <p class="date">30 November – 3 December 2027</p>
+      <p class="location">Baku, Azerbaijan</p>
+
+      <img class="art" src="assets/children-health-art.png" alt="Children and healthcare illustration" />
+      <p class="website">idpacongress2027.az</p>
+    </main>
+
+    <section class="support" aria-label="Organisational support">
+      <p>Organisational support</p>
+      <img src="assets/ceo-support.png" alt="CEO Caspian Event Organisers" />
+    </section>
+  </body>
 </html>
