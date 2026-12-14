@@ -4,12 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f3f8f9" />
-    <title>7th IDPA Congress – Invitation</title>
+    <title>7th IDPA Congress – Flyer & Invitation</title>
     <style>
       :root {
         color-scheme: light;
-        font-family: Arial, Helvetica, sans-serif;
-        color: #173b75;
         background: #e8eef2;
       }
 
@@ -29,317 +27,23 @@
       }
 
       .page {
+        display: block;
         width: min(100%, 920px);
+        height: auto;
         margin: 0 auto;
-        overflow: hidden;
-        background: #f7fbfc;
+        background: #fff;
         box-shadow: 0 8px 28px rgba(23, 59, 117, 0.16);
-      }
-
-      .flyer {
-        padding: 20px 24px 10px;
-        text-align: center;
-      }
-
-      .partners {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        align-items: center;
-        gap: 18px;
-        min-height: 160px;
-      }
-
-      .partner {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .partner img {
-        display: block;
-        max-width: 100%;
-        max-height: 132px;
-        height: auto;
-        object-fit: contain;
-      }
-
-      .partner-idpa img {
-        width: 92px;
-      }
-
-      .partner-association img {
-        width: 148px;
-      }
-
-      .partner-center img {
-        width: 160px;
-      }
-
-      .partner-idpa span {
-        margin-top: 2px;
-        color: #138b91;
-        font-size: 14px;
-        font-weight: 700;
-      }
-
-      .flyer h1 {
-        margin: 22px 0 20px;
-        color: #cf102d;
-        font-size: clamp(24px, 4.2vw, 38px);
-        line-height: 1.22;
-        text-transform: uppercase;
-      }
-
-      .flyer h1 span {
-        display: block;
-      }
-
-      .flyer h2 {
-        margin: 20px 0 8px;
-        color: #173b75;
-        font-size: clamp(25px, 4.5vw, 40px);
-        line-height: 1.2;
-      }
-
-      .art {
-        display: block;
-        width: 100%;
-        height: auto;
-      }
-
-      .date {
-        margin: 18px 0 2px;
-        color: #173b75;
-        font-size: clamp(22px, 4vw, 34px);
-        font-weight: 700;
-        line-height: 1.25;
-      }
-
-      .location {
-        margin: 0 0 18px;
-        color: #173b75;
-        font-size: clamp(22px, 4vw, 34px);
-        font-weight: 700;
-        line-height: 1.25;
-      }
-
-      .website {
-        margin: 8px 0 0;
-        color: #cf102d;
-        font-size: clamp(21px, 3.8vw, 30px);
-        font-weight: 700;
-      }
-
-      .letter {
-        padding: 18px 38px 28px;
-      }
-
-      .ornament {
-        height: 18px;
-        margin: 0 -38px;
-        background:
-          linear-gradient(90deg, #cf102d 0 12%, transparent 12% 14%, #173b75 14% 26%, transparent 26% 28%, #cf102d 28% 40%, transparent 40% 42%, #173b75 42% 54%, transparent 54% 56%, #cf102d 56% 68%, transparent 68% 70%, #173b75 70% 82%, transparent 82% 84%, #cf102d 84% 100%);
-        opacity: 0.9;
-      }
-
-      .letter-header {
-        display: grid;
-        grid-template-columns: 120px 1fr 150px;
-        align-items: center;
-        gap: 24px;
-        padding: 18px 0 14px;
-      }
-
-      .letter-header img {
-        display: block;
-        width: 100%;
-        max-height: 116px;
-        object-fit: contain;
-      }
-
-      .letter-header .idpa-emblem {
-        width: 102px;
-        margin: 0 auto;
-      }
-
-      .letter-header .association-mark {
-        width: 128px;
-        margin: 0 auto;
-      }
-
-      .letter-header .center-mark {
-        width: 148px;
-        margin: 0 auto;
-      }
-
-      .letter h1 {
-        margin: 0 0 8px;
-        color: #cf102d;
-        font-size: clamp(24px, 3.7vw, 35px);
-        line-height: 1.2;
-        text-align: center;
-        text-transform: uppercase;
-      }
-
-      .letter-meta {
-        margin: 0;
-        color: #173b75;
-        font-size: clamp(17px, 2.5vw, 23px);
-        font-weight: 700;
-        text-align: center;
-      }
-
-      .letter-body {
-        margin-top: 22px;
-        color: #101820;
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(16px, 2vw, 19px);
-        line-height: 1.47;
-      }
-
-      .letter-body p {
-        margin: 0 0 14px;
-      }
-
-      .letter-body .dear {
-        margin-bottom: 12px;
-      }
-
-      .letter-body .closing {
-        margin: 22px 0 18px;
-        font-weight: 700;
-        text-align: center;
-      }
-
-      .signatures {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 22px;
-        margin-top: 24px;
-        text-align: center;
-      }
-
-      .signature {
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
-        min-height: 105px;
-        font-size: clamp(15px, 1.9vw, 18px);
-        line-height: 1.35;
-      }
-
-      .signature-name {
-        display: block;
-        font-weight: 700;
-        text-transform: uppercase;
-      }
-
-      .signature-role {
-        display: block;
-        font-weight: 700;
-      }
-
-      .signature-mark {
-        display: block;
-        min-height: 43px;
-        color: #173b75;
-        font-family: "Brush Script MT", "Segoe Script", cursive;
-        font-size: 42px;
-        line-height: 1;
-        transform: rotate(-5deg);
       }
 
       @media (max-width: 680px) {
         main {
-          padding: 10px 0 24px;
           gap: 12px;
+          padding: 10px 0 24px;
         }
 
         .page {
           width: 100%;
           box-shadow: none;
-        }
-
-        .flyer {
-          padding: 12px 12px 6px;
-        }
-
-        .partners {
-          min-height: 118px;
-          gap: 8px;
-        }
-
-        .partner img {
-          max-height: 105px;
-        }
-
-        .partner-idpa img {
-          width: 68px;
-        }
-
-        .partner-association img {
-          width: 112px;
-        }
-
-        .partner-center img {
-          width: 124px;
-        }
-
-        .partner-idpa span {
-          font-size: 12px;
-        }
-
-        .flyer h1 {
-          margin: 18px 0 16px;
-        }
-
-        .flyer h2 {
-          margin-top: 16px;
-        }
-
-        .letter {
-          padding: 12px 18px 24px;
-        }
-
-        .ornament {
-          margin: 0 -18px;
-        }
-
-        .letter-header {
-          grid-template-columns: 82px 1fr 98px;
-          gap: 8px;
-          padding-top: 14px;
-        }
-
-        .letter-header .idpa-emblem {
-          width: 72px;
-        }
-
-        .letter-header .association-mark {
-          width: 88px;
-        }
-
-        .letter-header .center-mark {
-          width: 96px;
-        }
-
-        .letter-body {
-          font-size: 15px;
-          line-height: 1.45;
-        }
-
-        .signatures {
-          gap: 8px;
-        }
-
-        .signature {
-          min-height: 96px;
-          font-size: 13px;
-        }
-
-        .signature-mark {
-          font-size: 34px;
         }
       }
 
@@ -355,104 +59,30 @@
 
         .page {
           width: 210mm;
-          min-height: 297mm;
+          height: auto;
           box-shadow: none;
           page-break-after: always;
-        }
-
-        .flyer {
-          min-height: 297mm;
-        }
-
-        .letter {
-          padding: 12mm 14mm 10mm;
-        }
-
-        .ornament {
-          margin: 0 -14mm;
         }
       }
     </style>
   </head>
   <body>
     <main>
-      <section class="page flyer" aria-labelledby="flyer-title">
-        <div class="partners" aria-label="Congress partners">
-          <div class="partner partner-idpa">
-            <img src="assets/idpa-emblem.png" alt="IDPA emblem" />
-            <span>IDPA 2027</span>
-          </div>
-          <div class="partner partner-association">
-            <img src="assets/idpa-association-mark.png" alt="International Developmental Pediatrics Association" />
-          </div>
-          <div class="partner partner-center">
-            <img src="assets/pediatric-center-mark.png" alt="Republican Pediatric Center of Azerbaijan" />
-          </div>
-        </div>
-
-        <h1 id="flyer-title">
-          <span>7th International Developmental</span>
-          <span>Pediatrics Association (IDPA) Congress</span>
-        </h1>
-
-        <h2>Children with Chronic Conditions</h2>
-        <img class="art" src="assets/baku-skyline-art.png" alt="Baku skyline illustration" />
-
-        <p class="date">30 November – 3 December 2027</p>
-        <p class="location">Baku, Azerbaijan</p>
-
-        <img class="art" src="assets/children-health-art.png" alt="Children and healthcare illustration" />
-        <p class="website">idpacongress2027.az</p>
-      </section>
-
-      <article class="page letter" aria-labelledby="letter-title">
-        <div class="ornament" aria-hidden="true"></div>
-
-        <header class="letter-header">
-          <img class="idpa-emblem" src="assets/idpa-emblem.png" alt="IDPA emblem" />
-          <img class="association-mark" src="assets/idpa-association-mark.png" alt="International Developmental Pediatrics Association" />
-          <img class="center-mark" src="assets/pediatric-center-mark.png" alt="Republican Pediatric Center of Azerbaijan" />
-        </header>
-
-        <h1 id="letter-title">7th International Developmental Pediatrics Association (IDPA) Congress</h1>
-        <p class="letter-meta">30 November – 3 December 2027 | Baku, Azerbaijan</p>
-
-        <div class="letter-body">
-          <p class="dear">Dear colleagues,</p>
-
-          <p>On behalf of the International Developmental Pediatrics Association (IDPA) and the Republican Pediatric Center of Azerbaijan, with great honour, we invite you to the 7th International Developmental Pediatrics Association Congress. Once again commemorating the International Day of Persons with Disabilities, the Congress will take place in Baku, Azerbaijan, between November 30th and December 3rd 2027. Located at the crossroads of Europe and Asia, Baku offers a unique setting for international collaboration, knowledge exchange, and dialogue across cultures and countries.</p>
-
-          <p>IDPA provides an international scientific platform that brings together and supports clinicians, researchers, and policymakers working in developmental pediatrics and allied disciplines worldwide, with the shared goal of addressing inequities in opportunities for children to reach their full developmental potential. We are proud to continue the legacy of the six previous IDPA Congresses held consecutively in Türkiye, India, the Philippines, Lebanon (virtually), South Africa, and Guatemala. Over the past decade, IDPA Congresses have brought together participants globally to share scientific advances, advocacy initiatives, and experiences.</p>
-
-          <p>The Baku Congress theme is “Children with Chronic Conditions”. We will come together to look beyond medical diagnoses to see the whole child. We will focus on family-centered care, transdisciplinary care, inclusion, and equitable access to rights and services. Once again, our aim will be to contribute to policy, advocacy, research and services to build a future in which all children, including those living with chronic health conditions, have the opportunity to thrive, develop to their optimal potential and participate fully in life.</p>
-
-          <p>For the first time, the IDPA Congress will be held in Central Eurasia, bringing together professionals from different regions of the world. We invite professionals from all disciplines involved in supporting children and their families including developmental pediatrics, general pediatrics, family medicine, public health, child mental health, physical medicine and rehabilitation, physiotherapy, occupational therapy, speech and language therapy, child development and education, early intervention, special education, and social services—to join us and share their passion, knowledge and experience. As before, the Congress will feature Research and Model Program presentations.</p>
-
-          <p>IDPA and the Republican Pediatric Center of Azerbaijan invite you to experience the warm hospitality of Azerbaijan at the 7th International Developmental Pediatrics Association Congress in December 2027.</p>
-
-          <p class="closing">We look forward to welcoming you to Baku!</p>
-        </div>
-
-        <div class="signatures" aria-label="Congress signatories">
-          <div class="signature">
-            <span class="signature-mark" aria-hidden="true">Ezgi</span>
-            <span class="signature-name">Ezgi OZALP AKIN</span>
-            <span class="signature-role">IDPA President</span>
-          </div>
-          <div class="signature">
-            <span class="signature-mark" aria-hidden="true">Tarana</span>
-            <span class="signature-name">Tarana SEYID-MAMMADOVA</span>
-            <span class="signature-role">Congress Co-Chair</span>
-          </div>
-          <div class="signature">
-            <span class="signature-mark" aria-hidden="true">Erkin</span>
-            <span class="signature-name">Erkin RAHIMOV</span>
-            <span class="signature-role">Congress Co-Chair</span>
-          </div>
-        </div>
-
-        <div class="ornament" aria-hidden="true"></div>
-      </article>
+      <img
+        class="page"
+        src="assets/idpa-flyer-page.png"
+        width="1785"
+        height="2525"
+        alt="7th International Developmental Pediatrics Association Congress flyer"
+      />
+      <img
+        class="page"
+        src="assets/idpa-invitation-page.png"
+        width="1785"
+        height="2525"
+        alt="7th International Developmental Pediatrics Association Congress invitation letter"
+        loading="lazy"
+      />
     </main>
   </body>
 </html>
