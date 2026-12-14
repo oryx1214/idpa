@@ -50,6 +50,28 @@
         margin: 0;
       }
 
+      .support-brand {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin: 0 auto 28px;
+        color: #173b75;
+        font-size: clamp(20px, 3vw, 28px);
+        font-weight: 700;
+      }
+
+      .support-brand img {
+        width: 92px;
+        height: 92px;
+        object-fit: contain;
+      }
+
+      .contacts {
+        display: grid;
+        gap: 26px;
+      }
+
       .contact .company {
         font-size: clamp(20px, 3vw, 28px);
         font-weight: 700;
@@ -73,6 +95,11 @@
         gap: 8px 22px;
         margin-top: 18px;
         font-size: clamp(15px, 2vw, 18px);
+      }
+
+      .contact .person + .person {
+        padding-top: 26px;
+        border-top: 1px solid #d7e0ec;
       }
 
       .contact a {
@@ -105,6 +132,11 @@
         .contact .details {
           flex-direction: column;
           gap: 7px;
+        }
+
+        .support-brand {
+          margin-bottom: 24px;
+          gap: 12px;
         }
       }
 
@@ -150,14 +182,33 @@
         loading="lazy"
       />
       <section class="contact" aria-label="Caspian Event Organisers contact">
-        <p class="company">Caspian Event Organisers LLC</p>
-        <p class="name">Irina Babayeva</p>
-        <p class="role">Sponsorship manager</p>
-        <div class="details">
-          <a href="tel:+994124041000">+994 12 404 1000 (office)</a>
-          <a href="tel:+994124041078">+994 12 404 10 78 (direct)</a>
-          <a href="tel:+994554000578">+994 55 400 05 78</a>
-          <a href="mailto:Irina.Babayeva@ceo.az">Irina.Babayeva@ceo.az</a>
+        <div class="support-brand">
+          <span>Organisational support</span>
+          <img src="assets/ceo-organisational-support.jpg" alt="Caspian Event Organisers" />
+        </div>
+        <div class="contacts">
+          <div class="person">
+            <p class="company">Caspian Event Organisers LLC</p>
+            <p class="name">Irina Babayeva</p>
+            <p class="role">Sponsorship manager</p>
+            <div class="details">
+              <a href="tel:+994124041000">+994 12 404 1000 (office)</a>
+              <a href="tel:+994124041078">+994 12 404 10 78 (direct)</a>
+              <a href="tel:+994554000578">+994 55 400 05 78</a>
+              <a href="mailto:Irina.Babayeva@ceo.az">Irina.Babayeva@ceo.az</a>
+            </div>
+          </div>
+          <div class="person">
+            <p class="company">Caspian Event Organisers LLC</p>
+            <p class="name">Siyasat Aslanzade</p>
+            <p class="role">Delegate sales manager</p>
+            <div class="details">
+              <a href="tel:+994124041000">+994 12 404 1000 (office)</a>
+              <a href="tel:+994124041045">+994 12 404 10 45 (direct)</a>
+              <a href="tel:+994554000545">+994 55 400 05 45</a>
+              <a href="mailto:Siyasat.Aslanzade@ceo.az">Siyasat.Aslanzade@ceo.az</a>
+            </div>
+          </div>
         </div>
       </section>
     </main>
