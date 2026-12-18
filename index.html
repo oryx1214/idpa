@@ -61,9 +61,23 @@
         font-weight: 700;
       }
 
+      .support-company {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-align: left;
+      }
+
+      .support-company-name {
+        max-width: 150px;
+        font-size: clamp(12px, 1.55vw, 15px);
+        font-weight: 600;
+        line-height: 1.2;
+      }
+
       .support-brand img {
-        width: 92px;
-        height: 92px;
+        width: 52px;
+        height: 52px;
         object-fit: contain;
       }
 
@@ -138,6 +152,10 @@
           margin-bottom: 24px;
           gap: 12px;
         }
+
+        .support-company {
+          gap: 8px;
+        }
       }
 
       @media print {
@@ -184,7 +202,10 @@
       <section class="contact" aria-label="Caspian Event Organisers contact">
         <div class="support-brand">
           <span>Organisational support</span>
-          <img src="assets/ceo-organisational-support.jpg" alt="Caspian Event Organisers" />
+          <div class="support-company">
+            <img src="assets/ceo-organisational-support.jpg" alt="Caspian Event Organisers logo" />
+            <span class="support-company-name">Caspian Event Organisers</span>
+          </div>
         </div>
         <div class="contacts">
           <div class="person">
